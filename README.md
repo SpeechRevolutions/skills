@@ -21,6 +21,12 @@ Or install one skill:
 npx skills add SpeechRevolutions/skills --skill speech-revolutions-integrate
 ```
 
+In Claude Code, as a plugin:
+
+```
+/plugin install speech-revolutions-skills --marketplace SpeechRevolutions/skills
+```
+
 Then ask your agent, for example: *"Add Speech Revolutions transcription to this app: users upload
 a recording and get a transcript with speaker labels."*
 
